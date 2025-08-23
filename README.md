@@ -76,3 +76,7 @@ python run_demo.py
 # Disclaimer
 
 This code is provided for educational and research purposes only. Use at your own risk when connecting to live trading environments.
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
